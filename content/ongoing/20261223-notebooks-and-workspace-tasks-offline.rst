@@ -5,7 +5,7 @@ Notebooks and workspace tasks offline
 :outagestart: 2026-12-21 11:11
 :outagefinish:
 
-Following the `security incident of 20-21 December 2026 </resolved.html#20261223-security-incident>`__, some parts of OSB v2 are switched off until they have been made safe.
+Following the `security incident of 20-21 December 2026 <resolved.html#20261223-security-incident>`__, some parts of OSB v2 are switched off until they have been made safe.
 
 **Not available**
 

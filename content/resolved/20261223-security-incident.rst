@@ -14,8 +14,8 @@ The information accessed includes names, usernames, email addresses, profile det
 
 **What you should do**
 
-- Change your OSB password, if you log in with one.
-- Change it anywhere else you have used the same password.
+- If you log in with an OSB password, you will be prompted to change it when you next log in.
+- If you have used the same password elsewhere, please change it there as well.
 - Revoke and replace any passwords, API keys or tokens kept in your workspace files.
 
 **Affected services**
