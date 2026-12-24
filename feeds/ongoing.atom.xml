@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>OSB service status - ongoing</title><link href="https://status.opensourcebrain.org/" rel="alternate"/><link href="https://status.opensourcebrain.org/feeds/ongoing.atom.xml" rel="self"/><id>https://status.opensourcebrain.org/</id><updated>2026-12-23T18:00:00+00:00</updated><entry><title>Notebooks and workspace tasks offline</title><link href="https://status.opensourcebrain.org/20261223-notebooks-and-workspace-tasks-offline.html" rel="alternate"/><published>2026-12-23T18:00:00+00:00</published><updated>2026-12-23T18:00:00+00:00</updated><author><name>OSB contributors</name></author><id>tag:status.opensourcebrain.org,2026-12-23:/20261223-notebooks-and-workspace-tasks-offline.html</id><summary type="html">&lt;p&gt;Following the &lt;a class="reference external" href="resolved.html#20261223-security-incident"&gt;security incident of 20-21 December 2026&lt;/a&gt;, some parts of OSB v2 are switched off until they have been made safe.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Not available&lt;/strong&gt;&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;a class="reference external" href="https://v2.opensourcebrain.org"&gt;https://v2.opensourcebrain.org&lt;/a&gt;: notebooks (JupyterHub), including anonymous (not logged in) notebook sessions.&lt;/li&gt;
+&lt;li&gt;&lt;a class="reference external" href="https://v2.opensourcebrain.org"&gt;https://v2.opensourcebrain.org&lt;/a&gt;: workspace tasks.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Available&lt;/strong&gt;&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;a class="reference external" href="https://v2.opensourcebrain.org"&gt;https://v2.opensourcebrain.org&lt;/a&gt;: the website …&lt;/li&gt;&lt;/ul&gt;</summary><content type="html">&lt;p&gt;Following the &lt;a class="reference external" href="resolved.html#20261223-security-incident"&gt;security incident of 20-21 December 2026&lt;/a&gt;, some parts of OSB v2 are switched off until they have been made safe.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Not available&lt;/strong&gt;&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;a class="reference external" href="https://v2.opensourcebrain.org"&gt;https://v2.opensourcebrain.org&lt;/a&gt;: notebooks (JupyterHub), including anonymous (not logged in) notebook sessions.&lt;/li&gt;
+&lt;li&gt;&lt;a class="reference external" href="https://v2.opensourcebrain.org"&gt;https://v2.opensourcebrain.org&lt;/a&gt;: workspace tasks.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Available&lt;/strong&gt;&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;a class="reference external" href="https://v2.opensourcebrain.org"&gt;https://v2.opensourcebrain.org&lt;/a&gt;: the website, logins and your workspaces.&lt;/li&gt;
+&lt;li&gt;&lt;a class="reference external" href="https://v1.opensourcebrain.org"&gt;https://v1.opensourcebrain.org&lt;/a&gt; (OSB v1).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;All users were signed out on 21 December, so you will need to log in again.&lt;/p&gt;
+&lt;p&gt;If you have not done so yet, please change your OSB password, as described in the &lt;a class="reference external" href="/resolved.html#20261223-security-incident"&gt;security incident notice&lt;/a&gt;.&lt;/p&gt;
+</content><category term="ongoing"/></entry></feed>

@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>OSB service status - resolved category</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="refresh" content="60">
+  <link href="feeds/ongoing.atom.xml" type="application/atom+xml" rel="alternate" title="OSB service status ongoing outages RSS Feed" />
+  <link href="feeds/planned.atom.xml" type="application/atom+xml" rel="alternate" title="OSB service status planned outages RSS Feed" />
+  <link href="feeds/resolved.atom.xml" type="application/atom+xml" rel="alternate" title="OSB service status resolved outages RSS Feed" />
+  <link href="feeds/all.atom.xml" type="application/rss+xml" rel="alternate" title="OSB service status all outages RSS Feed" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" integrity="sha384-zCbKRCUGaJDkqS1kPbPd7TveP5iyJE0EjAuZQTgFLD2ylzuqKfdKlfG/eSrtxUkn" crossorigin="anonymous">
+  <link rel="icon"
+        type="image/png"
+        href="static/osbcircle.png">
+</head>
+
+<body id="index" class="home">
+  <nav class="navbar navbar-expand-lg navbar-light masthead justify-content-between py-2">
+    <div class="container">
+      <a href="/" class="navbar-brand"><img src="/theme/osblogofull.png" height="40px" alt="OSB Status"/></a>
+    </div>
+  </nav>
+
+	<div class="container">
+		<div class="jumbotron">
+			<h2 class="display-6">
+				<img src="theme/osblogofull.png" alt="Open Source Brain Logo"/ width="80%" align="center">
+			</h2>
+			<p class="lead">Infrastructure status</p>
+			<p>This page is manually updated to indicate the status of Open Source Brain services.</p>
+			<p>If you experience any issues on the Open Source Brain platforms, please <a href="https://docs.opensourcebrain.org/General/Contacts.html" target="_blank">contact us</a> or <a href="https://github.com/OpenSourceBrain/geppetto-osb/issues/new" target="_blank">file an issue on GitHub</a>.</p>
+		</div>
+	</div>
+		<div class="bg-light pb-5">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<div class="card border-danger my-5 mx-auto">
+							<div class="card-header text-white bg-danger">
+								<h3 class="card-title mb-0"><i class="fa fa-exclamation-triangle fa-fw mr-3"></i>1 Ongoing Outage</h3>
+							</div>
+							<div class="list-group list-group-flush">
+									<div class="list-group-item">
+	<h3>Notebooks and workspace tasks offline</h3>
+	<div><p>Following the <a class="reference external" href="resolved.html#20261223-security-incident">security incident of 20-21 December 2026</a>, some parts of OSB v2 are switched off until they have been made safe.</p>
+<p><strong>Not available</strong></p>
+<ul class="simple">
+<li><a class="reference external" href="https://v2.opensourcebrain.org">https://v2.opensourcebrain.org</a>: notebooks (JupyterHub), including anonymous (not logged in) notebook sessions.</li>
+<li><a class="reference external" href="https://v2.opensourcebrain.org">https://v2.opensourcebrain.org</a>: workspace tasks.</li>
+</ul>
+<p><strong>Available</strong></p>
+<ul class="simple">
+<li><a class="reference external" href="https://v2.opensourcebrain.org">https://v2.opensourcebrain.org</a>: the website, logins and your workspaces.</li>
+<li><a class="reference external" href="https://v1.opensourcebrain.org">https://v1.opensourcebrain.org</a> (OSB v1).</li>
+</ul>
+<p>All users were signed out on 21 December, so you will need to log in again.</p>
+<p>If you have not done so yet, please change your OSB password, as described in the <a class="reference external" href="/resolved.html#20261223-security-incident">security incident notice</a>.</p>
+</div>
+	<h5>Outage Started</h5>
+	<div class="mb-2">
+		Dec 21 2026, 11:11 
+	</div>
+	<h5>Anticipated End</h5>
+	<div>
+			unknown
+	</div>
+</div>
+							</div>
+						</div>
+						<div class="card border-primary my-5 mx-auto">
+							<div class="card-header text-white bg-primary">
+								<h3 class="card-title mb-0"><i class="fa fa-exclamation-triangle fa-fw mr-3"></i>0 Planned Outages</h3>
+							</div>
+							<div class="list-group list-group-flush">
+							</div>
+						</div>
+						<div class="text-right h4 mt-4">
+							<a href="/resolved.html">View resolved outages/issues &raquo;</a>
+						</div>	
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+  <div class="container">
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+      <p class="col-md-4 mb-0 text-muted">&copy; 2026 Open Source Brain contributors</p>
+
+      <ul class="nav col-md-4 justify-content-end">
+        <li class="nav-item"><a href="https://docs.opensourcebrain.org" class="nav-link px-2 text-muted">Documentation</a></li>
+        <li class="nav-item"><a href="https://docs.opensourcebrain.org/General/Contacts.html" class="nav-link px-2 text-muted">Contact</a></li>
+      </ul>
+    </footer>
+  </div>
+  <!-- Optional JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/js/all.min.js" crossorigin="anonymous"></script>
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-fQybjgWLrvvRgtW6bFlB7jaZrFsaBXjsOMm/tB9LTS58ONXgqbR9W8oWht/amnpF" crossorigin="anonymous"></script>
+</body>
+</html>
